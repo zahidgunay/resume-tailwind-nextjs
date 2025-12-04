@@ -15,8 +15,8 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Zahid Gunay",
-  description: "Zahid Gunay's Resume/CV built with Next.js",
+  title: "Jane Doe",
+  description: "Jane Doe's Resume/CV built with Next.js",
 };
 
 export default function RootLayout({
